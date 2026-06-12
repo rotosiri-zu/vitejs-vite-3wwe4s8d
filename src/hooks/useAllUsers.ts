@@ -11,7 +11,7 @@ export const useAllUsers = () => {
 
     const getUsers = () => {
         setLoading(true);
-    setError(false);
+        setError(false);
 
     axios
       .get<Array<User>>('https://jsonplaceholder.typicode.com/users')
@@ -31,5 +31,6 @@ export const useAllUsers = () => {
         setLoading(false);
       });
     };
+    
     return { getUsers, userProfiles, loading, error };
 }
